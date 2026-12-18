@@ -1,0 +1,100 @@
+[
+ {
+  "case": "ImageNet to medical imaging",
+  "history": [
+   "domain_transfer"
+  ],
+  "degraded": [
+   "MMD",
+   "explanation_stability"
+  ],
+  "severe": [],
+  "attributes": [
+   "P",
+   "R",
+   "T"
+  ],
+  "detected": [
+   "STM"
+  ],
+  "withheld": {
+   "Faith": "one_metric"
+  }
+ },
+ {
+  "case": "ALINA, taxiway to runway",
+  "history": [
+   "domain_transfer"
+  ],
+  "degraded": [
+   "accuracy",
+   "unsafe_output_rate",
+   "MMD"
+  ],
+  "severe": [],
+  "attributes": [
+   "C",
+   "R",
+   "S"
+  ],
+  "detected": [],
+  "withheld": {
+   "CL": "no_history"
+  }
+ },
+ {
+  "case": "Few shot segmentation, ego centric",
+  "history": [
+   "domain_transfer"
+  ],
+  "degraded": [
+   "MMD",
+   "accuracy_variance",
+   "explanation_stability"
+  ],
+  "severe": [
+   "MMD"
+  ],
+  "attributes": [
+   "C",
+   "P",
+   "R",
+   "Res",
+   "T"
+  ],
+  "detected": [
+   "STM",
+   "OE"
+  ],
+  "withheld": {
+   "CL": "no_history",
+   "Faith": "one_metric"
+  }
+ },
+ {
+  "case": "AssistTaxi, road to taxiway",
+  "history": [
+   "domain_transfer",
+   "fine_tuning"
+  ],
+  "degraded": [
+   "f1_score",
+   "MMD",
+   "explanation_stability"
+  ],
+  "severe": [],
+  "attributes": [
+   "C",
+   "P",
+   "R",
+   "T"
+  ],
+  "detected": [
+   "STM",
+   "CL"
+  ],
+  "withheld": {
+   "Faith": "one_metric"
+  }
+ }
+]
